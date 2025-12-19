@@ -1,0 +1,7 @@
+{
+  "name": "Lumina AI - Product Art Director",
+  "description": "An advanced AI-powered product modelshoot and art direction platform. Upload your product, receive creative directions from a virtual Art Director, and generate professional studio-quality lifestyle shots instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
